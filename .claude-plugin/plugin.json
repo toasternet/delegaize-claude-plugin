@@ -1,7 +1,7 @@
 {
   "name": "delegaize",
   "displayName": "DelegAIze",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "DelegAIze for Claude: work with your company's AI agents, CRM (leads, contacts, organisations), todos, calendar, mail drafts, documents, offers, invoices and contracts. Outbound actions wait for human approval in DelegAIze.",
   "author": {
     "name": "Innov-AI-tive GmbH",

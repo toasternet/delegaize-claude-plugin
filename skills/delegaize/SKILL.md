@@ -7,14 +7,15 @@ description: Work with DelegAIze, the business workspace with AI agents, CRM (le
 
 DelegAIze is a business workspace in which AI agents do office work for a company and people approve
 what goes out. The DelegAIze MCP tools reach the user's own DelegAIze account (one tenant = one
-organisation). Everything below uses only tools of this plugin's DelegAIze connector.
+organisation). Everything below uses only tools of this plugin's DelegAIze connector. Sending
+messages and deleting data are not available through this connector; they happen in DelegAIze after a
+person approves them.
 
 ## Orientation
 
 - `whoami` shows the tenant, the user and their role. Use it once when it is unclear whose data you see.
-- `list_my_tenants` lists further organisations the user may work in (for example a customer that
-  granted access); `switch_tenant` changes to one of them and back (tenant_id omitted = own tenant).
-  Tell the user when you switched.
+- `list_my_tenants` lists further organisations the user may access (for example a customer that
+  granted access). Changing the active organisation is done in the DelegAIze app.
 
 ## The tenant's agents
 
@@ -69,6 +70,15 @@ A new account starts empty. `list_integration_catalog` lists what can be connect
 CRM/ERP, telephony and more), `list_my_integrations` what is connected, and
 `request_integration_access` returns the link where the user connects a system. Never ask for or
 accept passwords, API keys or tokens in the chat; credentials are entered only in DelegAIze.
+
+## Connected systems
+
+Once a system is connected in DelegAIze, the connector also offers its tools, named after the system:
+for example `list_brevo_contacts`, `list_personio_persons`, `list_sap_sales_orders`,
+`get_google_ads_metrics`, `list_clockin_projects` or `create_salesforce_record`. A tool of a system that is
+not connected yet answers with what needs to be connected; then use `request_integration_access` for the link.
+Read tools of connected systems can run freely; write tools change data in that system, so confirm with
+the user first.
 
 ## Privacy
 

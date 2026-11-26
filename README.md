@@ -23,8 +23,14 @@ With the plugin, Claude can:
 - **Documents and knowledge**: search stored documents and the company knowledge base.
 - **Offers, invoices, contracts**: list and read them, draft offers, see contract deadlines.
 
-The connector exposes 53 tools. Each tool is annotated as read-only or as changing data, so Claude asks
-before changing anything when your settings require it.
+- **Connected systems**: once you connect a system in DelegAIze (for example Brevo, Personio, SAP, Salesforce,
+  Google Ads, clockin, Microsoft 365), its read and write tools become available.
+
+The connector offers about 980 tools; how many a user sees depends on the systems connected and on the
+user's role. Each tool is annotated as read-only or as changing data, so Claude asks before changing
+anything when your settings require it. Tools that send messages, place calls, publish posts or delete
+data are deliberately not part of this connector: those actions happen in DelegAIze after a person
+approves them.
 
 ## What the plugin contains
 
