@@ -1,7 +1,7 @@
 {
   "name": "delegaize",
   "displayName": "DelegAIze",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "DelegAIze for Claude: work with your company's AI agents, CRM (leads, contacts, organisations), todos, calendar, mail drafts, documents, offers, invoices and contracts. Outbound actions wait for human approval in DelegAIze.",
   "author": {
     "name": "Innov-AI-tive GmbH",
@@ -11,5 +11,14 @@
   "homepage": "https://delegaize.innov-ai-tive.de",
   "repository": "https://github.com/toasternet/delegaize-claude-plugin",
   "license": "MIT",
-  "keywords": ["crm", "ai-agents", "office", "productivity", "mcp", "delegaize"]
+  "keywords": [
+    "crm",
+    "ai-agents",
+    "office",
+    "productivity",
+    "mcp",
+    "delegaize"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://delegaize.innov-ai-tive.de/privacy-policy"
 }
