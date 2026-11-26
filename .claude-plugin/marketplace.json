@@ -1,0 +1,23 @@
+{
+  "name": "delegaize-plugins",
+  "owner": {
+    "name": "Innov-AI-tive GmbH",
+    "email": "info@innov-ai-tive.de",
+    "url": "https://delegaize.innov-ai-tive.de"
+  },
+  "metadata": {
+    "description": "Claude plugins by Innov-AI-tive GmbH"
+  },
+  "plugins": [
+    {
+      "name": "delegaize",
+      "source": "./",
+      "description": "DelegAIze for Claude: AI agents, CRM, todos, calendar, mail drafts, documents, offers and contracts.",
+      "version": "1.0.0",
+      "author": { "name": "Innov-AI-tive GmbH", "email": "info@innov-ai-tive.de" },
+      "homepage": "https://delegaize.innov-ai-tive.de",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

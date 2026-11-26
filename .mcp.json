@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "delegaize": {
+      "type": "http",
+      "url": "https://delegaize.innov-ai-tive.de/api/sb/functions/v1/mcp-server/directory"
+    }
+  }
+}
