@@ -13,7 +13,7 @@
       "name": "delegaize",
       "source": "./",
       "description": "DelegAIze for Claude: AI agents, CRM, todos, calendar, mail drafts, documents, offers and contracts.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": { "name": "Innov-AI-tive GmbH", "email": "info@innov-ai-tive.de" },
       "homepage": "https://delegaize.innov-ai-tive.de",
       "license": "MIT",
